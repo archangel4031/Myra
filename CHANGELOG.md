@@ -1,5 +1,8 @@
 #### Changelog
 
+- Ver 2.0.1 **(Stable)**
+    - Code updated for UE 5.9
+    - Added docs for AI agents for assisted coding
 - Ver 2.0.0 **(Stable Release)**
     - Plugin is out of beta
     - Code updated for UE 5.8

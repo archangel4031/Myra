@@ -18,15 +18,16 @@
 
 
 ---
+
 Myra is the next iteration of GAS Associate. Inspired by the Lyra Starter Project, Myra is a smaller version of Lyra (Mini-Lyra or Myra) that is easier to use. Myra tries to implement best practices from Lyra while keeping it simple and easy to use for beginners. 
 
-**Myra plugin is compiled for Unreal Engine 5.7**
+**Myra plugin is compiled for Unreal Engine 5.9**
+
+*This is the last version for UE5. See you with something new in UE6*
 
 Refer to [wiki pages](https://github.com/archangel4031/Myra/wiki) on how to use the plugin in its current state. Documentation is still in progress and things may change without notice.
 
----
-
-The default branch is now *main* instead of *master*. GAS Associate is deprecated and can be found on the *master* branch. GAS Associate is _NOT_ compatible with Myra.
+This plugin now supports working with AI Agents add snippet from [CONSUMER-SNIPPET.md](https://github.com/archangel4031/Myra/blob/main/CONSUMER-SNIPPET.md) to your AGENTS.md
 
 ---
 
