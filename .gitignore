@@ -12,7 +12,7 @@ VisualStudioTools/
 .qwen
 wiki
 
-AGENTS.md
+/AGENTS.md
 
 # Remove generated Custom Attribute Sets
 CustomAttributeSets/

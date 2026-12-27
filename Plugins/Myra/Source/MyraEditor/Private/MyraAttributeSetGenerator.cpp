@@ -113,7 +113,7 @@ FString FMyraAttributeSetGenerator::BuildHeaderContent(
 		if (bRep)
 			Out += FString::Printf(TEXT("\tUPROPERTY(BlueprintReadOnly, Category = \"Myra|%s\", ReplicatedUsing = OnRep_%s)\n"), *SetName, *AttrName);
 		else
-			Out += TEXT("\tUPROPERTY(BlueprintReadOnly)\n");
+			Out += FString::Printf(TEXT("\tUPROPERTY(BlueprintReadOnly, Category = \"Myra|%s\")\n"), *SetName);
 
 		Out += FString::Printf(TEXT("\tFGameplayAttributeData %s;\n"), *AttrName);
 		Out += FString::Printf(TEXT("\tATTRIBUTE_ACCESSORS(U%s, %s)\n\n"), *ClassName, *AttrName);
@@ -123,7 +123,14 @@ FString FMyraAttributeSetGenerator::BuildHeaderContent(
 		{
 			const FString MaxName = TEXT("Max") + AttrName;
 			Out += FString::Printf(TEXT("\t/** Maximum value for %s. */\n"), *AttrName);
-			Out += FString::Printf(TEXT("\tUPROPERTY(BlueprintReadOnly, Category = \"Myra|%s\", ReplicatedUsing = OnRep_%s)\n"), *SetName, *MaxName);
+			if (bRep)
+			{
+				Out += FString::Printf(TEXT("\tUPROPERTY(BlueprintReadOnly, Category = \"Myra|%s\", ReplicatedUsing = OnRep_%s)\n"), *SetName, *MaxName);
+			}
+			else
+			{
+				Out += FString::Printf(TEXT("\tUPROPERTY(BlueprintReadOnly, Category = \"Myra|%s\")\n"), *SetName);
+			}
 			Out += FString::Printf(TEXT("\tFGameplayAttributeData %s;\n"), *MaxName);
 			Out += FString::Printf(TEXT("\tATTRIBUTE_ACCESSORS(U%s, %s)\n\n"), *ClassName, *MaxName);
 		}
